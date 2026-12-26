@@ -1,0 +1,29 @@
+name: 🐛 Bug report
+description: A shortcut does not work, or runs when it should not
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: Your shortcut, the keys you press, and what happens
+    validations:
+      required: true
+  - type: input
+    id: layout
+    attributes:
+      label: Keyboard layout
+      placeholder: German (QWERTZ)
+    validations:
+      required: true
+  - type: textarea
+    id: event
+    attributes:
+      label: Key event
+      description: 'Run this in the console, press the keys, and paste the last line: addEventListener("keydown", (e) => console.log(e.key, e.code, e.ctrlKey, e.altKey, e.shiftKey, e.metaKey))'
+  - type: input
+    id: versions
+    attributes:
+      label: hotkeyed, browser and OS versions
+      placeholder: hotkeyed 1.0.0, Chrome 143, Windows 11
+    validations:
+      required: true
